@@ -1,5 +1,7 @@
 # tiff-loader
 
+> **Retired:** NiiVue ≥1.0 ([niivue/mono](https://github.com/niivue/mono)) reads TIFF, OME-TIFF and ImageJ stacks natively; use `@niivue/nv-ext-tile` for SVS and pyramidal slides. Zeiss LSM metadata (voxel size, thumbnails) is not yet ported.
+
 The tiff-loader is a NiiVue plugin that converts TIFF bitmap images into NIfTI voxel-based images. It uses the [geotiff](https://github.com/geotiffjs/geotiff.js) library to parse TIFF files.
 
 The Tagged Image File Format [(TIFF)](https://paulbourke.net/dataformats/tiff/) became popular in miscroscopy due to features including support of high precision (16-bit depth), the ability to store multiple 2D slices in a single file, and the ability to define custom tags that report scanning important parameters. Various tools extend the TIFF format with their own metadata:
@@ -73,7 +75,7 @@ npm run dev
 
 While TIFF is a popular 2D image format for bitmaps, it is also used by scientific instruments for multi-frame datasets with high precision (e.g. 16-bit scalars).
 
- - [ImageJ samples](https://samples.fiji.sc/) including ImageJ TIFF and LSM (Leica variation of TIFF).
+ - [ImageJ samples](https://samples.fiji.sc/) including ImageJ TIFF and LSM (Zeiss variation of TIFF).
  - [OME-TIFF sample data](https://ome-model.readthedocs.io/en/stable/ome-tiff/data.html) illustrating various extensions (tiff, tif, tf2, tf8, btf).
  - [Example TIFF images illustrating edge cases such as rare compression schemes](https://github.com/tlnagy/exampletiffs).
  - [OpenSlide](https://openslide.org/) provides sample images for many TIFF variants (bif, scn).
